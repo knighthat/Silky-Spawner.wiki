@@ -25,4 +25,4 @@
 > * remove
 > * create
 > * gui
-## **ErrorCode**
+## [**ErrorCode**](https://github.com/knighthat/SilkySpawner/wiki/Report-the-ErrorCode)

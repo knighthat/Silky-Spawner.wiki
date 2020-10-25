@@ -13,10 +13,13 @@
 > * Custom Enchantment
 > * Getting spawners.
 > * Changing Spawn type
-> * 
-> * 
-> * 
-> * 
+> * Mob's name
+> * Commands getter
+> * Menus
 ## **Commands**
+> * help
+> * reload
+> * 
+> * 
 ## **Permissions**
 ## **ErrorCode**

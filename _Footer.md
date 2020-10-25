@@ -1,2 +1,2 @@
 Hey, I just want to thank you for choosing my plugin as a part of your server. I know my plugin kind of hard to understand but once you get used to it, it will be very useful and helpful to your server.\
-**This plugin took my a lot of time and effort to develop and maintain it, so if you can please donate to me via my ☛ [PayPal](https://paypal.me/TnKnightN) ☚**
+**This plugin took me a lot of time and effort to develop and maintain it, so if you can please donate to me via my ☛ [PayPal](https://paypal.me/TnKnightN) ☚**

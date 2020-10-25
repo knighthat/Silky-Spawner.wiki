@@ -1,8 +1,10 @@
 ![](https://i.ibb.co/PTdPFpk/2020-10-13-11-11-18.png)
-***
+
+
 # Description
 > Main ability is to pick up a spawner with enchantment (**CustomEnchantment** or **SilkTouch**).
 > But there are few more features that you may need below. Check it out!
+
 
 # Exampless
 > Config.yml
@@ -47,6 +49,6 @@
 
 # Quick Tips
 > ## Troubles with configurations? 
-> > No worries, move everything to another folder and let my plugin handle everything.
+> * No worries, move everything to another folder and let my plugin handle everything.
 > ## ErrorCode?
-> > If you receive an ErrorCode, please report it to my in the Issues tab, or send it to my Discord. Don’t forget to explain how did you triggered the error.	
+> * If you receive an ErrorCode, please report it to my in the Issues tab, or send it to my Discord. Don’t forget to explain how did you triggered the error.	

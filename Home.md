@@ -10,7 +10,7 @@
 > Config.yml\
 > Message.yml\
 > Guisconfig.yml\
-> Mobs.yml\
+> Mobs.yml
 
 
 # Available Features

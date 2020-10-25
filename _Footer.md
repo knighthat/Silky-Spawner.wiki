@@ -1,0 +1,2 @@
+Hey, thank you for choosing my plugin. Here is the Wiki you may need to learn how to use my plugin. Although, I know my plugin kind of hard to know how to use but once you master it, everything will be a piece of cake
+This plugin took me a lot of time and effort to develop so if you can, please donate for it. Here is the link to my ☛ [**PayPal**](https://paypal.me/TnKnightN) ☚

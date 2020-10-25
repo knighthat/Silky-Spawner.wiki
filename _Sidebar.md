@@ -1,4 +1,4 @@
-# [_**SILKY SPAWNER**_](https://github.com/knighthat/SilkySpawner/wiki)
+``# [_**SILKY SPAWNER**_](https://github.com/knighthat/SilkySpawner/wiki)
 > ## **Download/install**
 > ## **Examples**
 > > config.yml

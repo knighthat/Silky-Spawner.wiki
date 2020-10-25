@@ -1,5 +1,5 @@
 # [_**SILKY SPAWNER**_](https://github.com/knighthat/SilkySpawner/wiki)
-## **Download/install**
+## **Download/Install**
 ## **Examples**
 > * config.yml
 > * message.yml
@@ -8,6 +8,7 @@
 ## **Features**
 > * Main feature
 > * Spawner's name
+> * Modify lore
 ## **Commands**
 ## **Permissions**
 ## **ErrorCode**

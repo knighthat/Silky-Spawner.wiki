@@ -19,7 +19,10 @@
 ## **Commands**
 > * help
 > * reload
-> * 
-> * 
-## **Permissions**
+> * enchant
+> * setname
+> * lore
+> * remove
+> * create
+> * gui
 ## **ErrorCode**

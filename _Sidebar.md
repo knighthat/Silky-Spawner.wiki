@@ -1,13 +1,13 @@
 # [_**SILKY SPAWNER**_](https://github.com/knighthat/SilkySpawner/wiki)
-1. ## **Download/install**
-2. ## **Examples**
+## **Download/install**
+## **Examples**
 > * config.yml
 > * message.yml
 > * guisconfig.yml
 > * mobs.yml
-3. ## **Features**
+## **Features**
 > * Main feature
 > * Spawner's name
-4. ## **Commands**
-5. ## **Permissions**
-6. ## **ErrorCode**
+## **Commands**
+## **Permissions**
+## **ErrorCode**

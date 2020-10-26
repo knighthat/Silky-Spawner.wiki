@@ -6,7 +6,7 @@
 ### help 
 ### reload
 ### enchant
-### setnam
+### setname
 ### lore
 ### remove
 ### create

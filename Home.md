@@ -1,16 +1,16 @@
 ![](https://i.ibb.co/PTdPFpk/2020-10-13-11-11-18.png)
 
 
-# Description
+# _**Description**_
 > Main ability is to pick up a spawner with enchantment (**CustomEnchantment** or **SilkTouch**).
 > But there are few more features that you may need below. Check it out!
 
 
-# Exampless
-> Config.yml\
-> Message.yml\
-> Guisconfig.yml\
-> Mobs.yml
+# **_Examples_**
+> [config.yml](https://pastebin.com/QZ58RgTe)\
+> [message.yml](https://pastebin.com/bwNjpTfr)\
+> [guisconfig.yml](https://pastebin.com/bwNjpTfr)\
+> [mobs.yml](https://pastebin.com/4p2g7PFT)
 
 
 # Available Features

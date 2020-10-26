@@ -3,14 +3,14 @@
 > Secondly, my plugin also has the Tab Completer to make everything easier for you.\
 > Thirdly, most of my commands are hoverable and clickable, which mean that you can set annotation and what player will get when they click on the command. How impressive?\
 > You may also want to visit and learn how to use other commands:
-* [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help-1)
-* [reload](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload-1)
-* [enchant](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#enchant-1)
-* [setname](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#setname-1)
-* [lore](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#lore-1)
-* [remove](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#remove-1)
-* [create](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#create-1)
-* [gui](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#gui-1)
+* [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help)
+* [reload](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload)
+* [enchant](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#enchant)
+* [setname](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#setname)
+* [lore](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#lore)
+* [remove](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#remove)
+* [create](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#create)
+* [gui](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#gui)
 
 ***
 

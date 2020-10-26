@@ -1,11 +1,11 @@
-# [```SILKY SPAWNER```](https://github.com/knighthat/SilkySpawner/wiki)
+# [**```SILKY SPAWNER```**](https://github.com/knighthat/SilkySpawner/wiki)
 ## [**Download/Install**](https://github.com/knighthat/SilkySpawner/wiki/Download-Install)
-## **Examples**
+## _**Examples**_
 * [config.yml](https://pastebin.com/QZ58RgTe)
 * [message.yml](https://pastebin.com/bwNjpTfr)
 * [guisconfig.yml](https://pastebin.com/SJX46Jvj)
 * [mobs.yml](https://pastebin.com/4p2g7PFT)
-## **Features**
+## _**Features**_
 * Main feature
 * Spawner's name
 * Modifying lore
@@ -16,7 +16,7 @@
 * Mob's name
 * Commands getter
 * Menus
-## [**Commands**](https://github.com/knighthat/SilkySpawner/wiki/Help-Command)
+## [_**Commands**_](https://github.com/knighthat/SilkySpawner/wiki/Help-Command)
 * [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help)
 * [reload](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload)
 * [enchant](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#enchant)

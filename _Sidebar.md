@@ -1,5 +1,5 @@
 # [**```SILKY SPAWNER```**](https://github.com/knighthat/SilkySpawner/wiki)
-## [**Download/Install**](https://github.com/knighthat/SilkySpawner/wiki/Download-Install)
+## [_**Download/Install**_](https://github.com/knighthat/SilkySpawner/wiki/Download-Install)
 ## _**Examples**_
 * [config.yml](https://pastebin.com/QZ58RgTe)
 * [message.yml](https://pastebin.com/bwNjpTfr)

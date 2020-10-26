@@ -12,7 +12,7 @@
 * Modifying lore
 * Floating name/lore
 * Custom Enchantment
-* Getting spawners.
+* Creating spawners.
 * Changing Spawn type
 * Mob's name
 * Commands getter

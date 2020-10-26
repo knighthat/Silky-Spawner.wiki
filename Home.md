@@ -1,19 +1,19 @@
 ![](https://i.ibb.co/PTdPFpk/2020-10-13-11-11-18.png)
 
 
-# _**Description**_
+# _**```Description```**_
 > Main ability is to pick up a spawner with enchantment (**CustomEnchantment** or **SilkTouch**).
 > But there are few more features that you may need below. Check it out!
 
 
-# **_Examples_**
+# **_```Examples```_**
 > [config.yml](https://pastebin.com/QZ58RgTe)\
 > [message.yml](https://pastebin.com/bwNjpTfr)\
 > [guisconfig.yml](https://pastebin.com/bwNjpTfr)\
 > [mobs.yml](https://pastebin.com/4p2g7PFT)
 
 
-# Available Features
+# _**```Available Features```**_
 > * Picking spawners up.
 > * Set/change your spawner’s name.
 > * Modifying lore with 4 options: adding, setting, inserting, removing.
@@ -23,12 +23,12 @@
 > * Changing spawn type by using spawn egg.
 > * Changing mob’s name (supported types only).
 > * Annotation and command suggestion (most commands).\
-> ### ***Special:** Supports menu for each command.
+> ***Special:** Supports menu for each command.
 
 
-# Commands
+# _**```Commands```**_
 > All sub commands below must be started with either: **/silkyspawner**, **/spawner**, **/ss**\
-> ### **_List of sub commands_**:
+> **_List of sub commands_**:
 > 1. **help**: List all available commands.
 > 2. **reload**: Reload the plugin.
 > 3. **enchant**: Add custom enchantment to your pickaxe (only pickaxe).
@@ -39,15 +39,15 @@
 > 8. **gui**: Open main page of menus.
 
 
-# Permissions
-> _NOT RECOMMEND_ but all the command permissions can be changed by YOU in config.yml
+# _**```Permissions```**_
+> **NOT RECOMMEND** but all the command permissions can be changed by YOU in config.yml
 > Here is the default:
 > * **silkyspawner.admin** - Requires to reload the plugin.
 > * **silkyspawner.command.[Sub Commands]** - Only players with given permission can perform that command
 > * **silkyspawner.changemob** – Allows changing mob type by right-click the spawner with spawn egg.
 
 
-# Quick Tips
+# _**```Quick Tips```**_
 > ## Troubles with configurations? 
 > * No worries, move everything to another folder and let my plugin handle everything.
 > ## ErrorCode?

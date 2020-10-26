@@ -23,7 +23,7 @@
 > * Changing spawn type by using spawn egg.
 > * Changing mob’s name (supported types only).
 > * Annotation and command suggestion (most commands).\
-> ***Special:** Supports menu for each command.
+> ***Special:** Menu for each command.
 
 
 # _**```Commands```**_

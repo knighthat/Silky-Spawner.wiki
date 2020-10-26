@@ -16,7 +16,7 @@
 * Mob's name
 * Commands getter
 * Menus
-## **Commands**
+## [**Commands**](https://github.com/knighthat/SilkySpawner/wiki/Help-Command)
 * [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help)
 * [reload](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload)
 * [enchant](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#enchant)

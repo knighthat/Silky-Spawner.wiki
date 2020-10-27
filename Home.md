@@ -50,5 +50,5 @@
 # _**```Quick Tips```**_
 > ## Troubles with configurations? 
 > * No worries, move everything to another folder and let my plugin handle everything.
-> ## ErrorCode?
+> ## [ErrorCode?](https://github.com/knighthat/SilkySpawner/wiki/Report-the-ErrorCode)
 > * If you receive an ErrorCode, please report it to my in the Issues tab, or send it to my Discord. Don’t forget to explain how did you triggered the error.	

@@ -14,16 +14,16 @@
 
 
 # _**```Available Features```**_
-> * Picking spawners up.
-> * Set/change your spawner’s name.
-> * Modifying lore with 4 options: adding, setting, inserting, removing.
-> * Floating name and lore once placed, also remove when pick up.
-> * Custom Enchantment to pick the spawner up
-> * Creating spawner with specific mob type.
-> * Changing spawn type by using spawn egg.
-> * Changing mob’s name (supported types only).
-> * Annotation and command suggestion (most commands).\
-> ***Special:** Menu for each command.
+> * [Picking spawners up.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#main-ability)
+> * [Set/change your spawner’s name.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#setchange-spawners-name)
+> * [Modifying lore with 4 options: adding, setting, inserting, removing.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#modifying-lore)
+> * [Floating name and lore once placed, also remove when pick up.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#floating-name-and-lore)
+> * [Custom Enchantment to pick the spawner up.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#custom-enchantment)
+> * [Creating spawner with specific mob type.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#creating-spawners)
+> * [Changing spawn type by using spawn egg.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#changing-mob-type)
+> * [Changing mob’s name (supported types only).](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#mobs-name)
+> * [Annotation and command suggestion (most commands).](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
+> [***Special:** Menu for each command.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
 
 
 # _**```Commands```**_

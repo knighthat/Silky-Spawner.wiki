@@ -6,17 +6,17 @@
 * [message.yml](https://pastebin.com/bwNjpTfr)
 * [guisconfig.yml](https://pastebin.com/SJX46Jvj)
 * [mobs.yml](https://pastebin.com/4p2g7PFT)
-## _**Features**_
-* Main feature
-* Spawner's name
-* Modifying lore
-* Floating name/lore
-* Custom Enchantment
-* Creating spawners.
-* Changing Spawn type
-* Mob's name
-* Commands getter
-* Menus
+## [_**Features**_](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature)
+* [Main feature](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#main-ability)
+* [Spawner's name](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#setchange-spawners-name)
+* [Modifying lore](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#modifying-lore)
+* [Floating name/lore](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#floating-name-and-lore)
+* [Custom Enchantment](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#custom-enchantment)
+* [Creating spawners](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#creating-spawners)
+* [Changing Spawn type](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#changing-mob-type)
+* [Mob's name](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#mobs-name)
+* [Commands getter](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
+* [Menus](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
 ## [_**Commands**_](https://github.com/knighthat/SilkySpawner/wiki/Help-Command)
 * [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help)
 * [reload](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload)

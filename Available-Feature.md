@@ -29,14 +29,14 @@
 # Custom Enchantment
 > In order to make more fun, Custom Enchantment is an important that can't be missing on your server. You can also switch between my Custom Enchantment and SilkTouch Enchantment in config.yml\
 ![illustration](https://i.ibb.co/GWCvQJ4/mainfeature.png)\
-> Surprisingly, name of the Custom Enchanement can be changed by YOU, yes no jokes, you can change it as you want too\
-> Despite all the things listed above, here are some advantages and disadvantages of this Custom Enchantment feature\
-> **Advantages**:\
-> 1. Increase diversity of enchantments in Minecraft.\
-> 2. Looks cooler than using SilkTouch.\
-> 3. All the things above.\
-> **Disadvantages**\
-> 1. Incompatible with servers using version 1.16.2 (Don't know why).\
+> Surprisingly, name of the Custom Enchanement can be changed by YOU, yes no jokes, you can change it as you want too
+> Despite all the things listed above, here are some advantages and disadvantages of this Custom Enchantment feature
+> **Advantages**:
+> 1. Increase diversity of enchantments in Minecraft.
+> 2. Looks cooler than using SilkTouch.
+> 3. All the things above.
+> **Disadvantages**
+> 1. Incompatible with servers using version 1.16.2 (Don't know why).
 > 2. May cause some lags and error such as cannot pick a spawner up or cannot add enchantment to pickaxe (but it VERY VERY VERY VERY RARE).
 
 # Creating Spawners

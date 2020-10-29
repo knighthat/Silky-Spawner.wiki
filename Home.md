@@ -7,9 +7,9 @@ But there are few more features that you may need below. Check it out!
 > To see download/install instruction, please visit ☞ [_**THIS**_](https://github.com/knighthat/Silky-Spawner/wiki/Download-Install) ☜ page.
 
 # **_```Examples```_**
-* [config.yml](https://pastebin.com/QZ58RgTe)\
-* [message.yml](https://pastebin.com/bwNjpTfr)\
-* [guisconfig.yml](https://pastebin.com/bwNjpTfr)\
+* [config.yml](https://pastebin.com/QZ58RgTe)
+* [message.yml](https://pastebin.com/bwNjpTfr)
+* [guisconfig.yml](https://pastebin.com/bwNjpTfr)
 * [mobs.yml](https://pastebin.com/4p2g7PFT)
 
 

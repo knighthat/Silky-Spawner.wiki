@@ -1,11 +1,13 @@
 [**```SILKY SPAWNER```**](https://github.com/knighthat/SilkySpawner/wiki)
 ---
 ## [_**Download/Install**_](https://github.com/knighthat/SilkySpawner/wiki/Download-Install)
-## _**Examples**_
+
+## [_**Examples**_](https://github.com/knighthat/Silky-Spawner/wiki#examples)
 * [config.yml](https://pastebin.com/QZ58RgTe)
 * [message.yml](https://pastebin.com/bwNjpTfr)
 * [guisconfig.yml](https://pastebin.com/SJX46Jvj)
 * [mobs.yml](https://pastebin.com/4p2g7PFT)
+
 ## [_**Features**_](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature)
 * [Main feature](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#main-ability)
 * [Spawner's name](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#setchange-spawners-name)
@@ -17,6 +19,7 @@
 * [Mob's name](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#mobs-name)
 * [Commands getter](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
 * [Menus](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
+
 ## [_**Commands**_](https://github.com/knighthat/SilkySpawner/wiki/Help-Command)
 * [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help)
 * [reload](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload)
@@ -26,4 +29,5 @@
 * [remove](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#remove)
 * [create](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#create)
 * [gui](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#gui)
+
 ## [**ErrorCode**](https://github.com/knighthat/SilkySpawner/wiki/Report-the-ErrorCode)

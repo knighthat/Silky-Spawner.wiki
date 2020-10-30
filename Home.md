@@ -29,14 +29,14 @@ But there are few more features that you may need below. Check it out!
 # _**```Commands```**_
 All sub commands below must be started with either: **/silkyspawner**, **/spawner**, **/ss**\
 **_List of sub commands_**:
-1. **help**: List all available commands.
-2. **reload**: Reload the plugin.
-3. **enchant**: Add custom enchantment to your pickaxe (only pickaxe).
-4. **setname**: Name your spawner.
-5. **lore**: Add/insert/set/remove lore of the spawner.
-6. **remove**: Remove all the floating name and lore within the given radius.
-7. **create**: Give you a spawner contains creature that you indicated.
-8. **gui**: Open main page of menus.
+1. **`/silkyspawner help`**: List all available commands.
+2. **`/silkyspawner reload`**: Reload the plugin.
+3. **`/silkyspawner enchant`**: Add custom enchantment to your pickaxe (only pickaxe).
+4. **`/silkyspawner setname`**: Name your spawner.
+5. **`/silkyspawner lore [add/insert/set/remove] <lore>`**: Add/insert/set/remove lore of the spawner.
+6. **`/silkyspawner remove [radius]`**: Remove all the floating name and lore within the given radius.
+7. **`/silkyspawner create [mob name]`**: Give you a spawner contains creature that you indicated.
+8. **`/silkyspawner gui`**: Open main page of menus.
 
 
 # _**```Permissions```**_

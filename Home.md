@@ -40,10 +40,10 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 
 
 # _**```Permissions```**_
-1. _**Admin**_
+> _**1. Admin**_
 * **silkyspawner.**** - Most powerful permission
 * **silkyspawner.admin** - Requires to reload the plugin
-2. _**Commands**_
+> _**2. Commands**_
 * **silkyspawner.command.*** - Can cast any commands with this permission.
 * **silkyspawner.command.setname**
 * **silkyspawner.command.enchant**
@@ -60,7 +60,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **silkyspawner.command.lore.set**
 * **silkyspawner.command.lore.insert**
 * **silkyspawner.command.lore.remove**
-3. _**Menu**_
+> _**3. Menu**_
 * **silkyspawner.menu.**** - Access to anything in menu.
 - 
 * **silkyspawner.menu.create.***
@@ -77,7 +77,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **silkyspawner.menu.lore.set**
 * **silkyspawner.menu.lore.insert**
 * **silkyspawner.menu.lore.remove**
-4. _**Mob Changing**_
+> _**4. Mob Changing**_
 * **silkyspawner.changemob.*** - Can change to any kind of mob
 * **silkyspawner.changemob.[mob name]**
 

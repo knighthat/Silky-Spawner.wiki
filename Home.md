@@ -64,7 +64,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **silkyspawner.menu.**** - Access to anything in menu.
 - 
 * **silkyspawner.menu.create.***
-* **silkyspawner.menu.create** - Gives access to create menu
+* **silkyspawner.menu.create** - Gives access to create menu.
 * **silkyspawner.menu.create.[mob name]**
 - 
 * **silkyspawner.menu.setname**
@@ -74,6 +74,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **silkyspawner.menu.remove**
 - 
 * **silkyspawner.menu.lore.*** - All in one node.
+* **silkyspawner.menu.lore** - Gives access to lore menu.
 * **silkyspawner.menu.lore.add**
 * **silkyspawner.menu.lore.set**
 * **silkyspawner.menu.lore.insert**

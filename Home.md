@@ -64,6 +64,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **silkyspawner.menu.**** - Access to anything in menu.
 - 
 * **silkyspawner.menu.create.***
+* **silkyspawner.menu.create** - Gives access to create menu
 * **silkyspawner.menu.create.[mob name]**
 - 
 * **silkyspawner.menu.setname**

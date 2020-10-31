@@ -70,7 +70,6 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **silkyspawner.menu.setname**
 * **silkyspawner.menu.enchant**
 * **silkyspawner.menu.help**
-* **silkyspawner.menu.gui**
 * **silkyspawner.menu.remove**
 - 
 * **silkyspawner.menu.lore.*** - All in one node.

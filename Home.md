@@ -41,47 +41,47 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 
 
 # _**```Permissions```**_
-> _**1. Admin**_
-* **silkyspawner.**** - Most powerful permission
-* **silkyspawner.admin** - Requires to reload the plugin
-> _**2. Commands**_
-* **silkyspawner.command.*** - Can cast any commands with this permission.
-* **silkyspawner.command.setname**
-* **silkyspawner.command.enchant**
-* **silkyspawner.command.help**
-* **silkyspawner.command.gui**
-* **silkyspawner.command.remove**
+### _**1. Admin**_
+* **`silkyspawner.*`** - Most powerful permission
+* **`silkyspawner.admin`** - Requires to reload the plugin
+### _**2. Commands**_
+* **`silkyspawner.command.*`** - Can cast any commands with this permission.
+* **`silkyspawner.command.setname`**
+* **`silkyspawner.command.enchant`**
+* **`silkyspawner.command.help`**
+* **`silkyspawner.command.gui`**
+* **`silkyspawner.command.remove`**
 - 
-* **silkyspawner.command.create.*** - Create spawner with any mobs.
-* **silkyspawner.command.create.getlist**
-* **silkyspawner.command.create.[mob name]**
+* **`silkyspawner.command.create.*`** - Create spawner with any mobs.
+* **`silkyspawner.command.create.getlist`**
+* **`silkyspawner.command.create.[mob name]`**
 - 
-* **silkyspawner.command.lore.*** - All in one node.
-* **silkyspawner.command.lore.add**
-* **silkyspawner.command.lore.set**
-* **silkyspawner.command.lore.insert**
-* **silkyspawner.command.lore.remove**
-> _**3. Menu**_
-* **silkyspawner.menu.**** - Access to anything in menu.
+* **`silkyspawner.command.lore.*`** - All in one node.
+* **`silkyspawner.command.lore.add`**
+* **`silkyspawner.command.lore.set`**
+* **`silkyspawner.command.lore.insert`**
+* **`silkyspawner.command.lore.remove`**
+### _**3. Menu**_
+* **`silkyspawner.menu.*`** - Access to anything in menu.
 - 
-* **silkyspawner.menu.create.***
-* **silkyspawner.menu.create** - Gives access to create menu.
-* **silkyspawner.menu.create.[mob name]**
+* **`silkyspawner.menu.create.*`**
+* **`silkyspawner.menu.create`** - Gives access to create menu.
+* **`silkyspawner.menu.create.[mob name]`**
 - 
-* **silkyspawner.menu.setname**
-* **silkyspawner.menu.enchant**
-* **silkyspawner.menu.help**
-* **silkyspawner.menu.remove**
+* **`silkyspawner.menu.setname`**
+* **`silkyspawner.menu.enchant`**
+* **`silkyspawner.menu.help`**
+* **`silkyspawner.menu.remove`**
 - 
-* **silkyspawner.menu.lore.*** - All in one node.
-* **silkyspawner.menu.lore** - Gives access to lore menu.
-* **silkyspawner.menu.lore.add**
-* **silkyspawner.menu.lore.set**
-* **silkyspawner.menu.lore.insert**
-* **silkyspawner.menu.lore.remove**
-> _**4. Mob Changing**_
-* **silkyspawner.changemob.*** - Can change to any kind of mob
-* **silkyspawner.changemob.[mob name]**
+* **`silkyspawner.menu.lore.*`** - All in one node.
+* **`silkyspawner.menu.lore`** - Gives access to lore menu.
+* **`silkyspawner.menu.lore.add`**
+* **`silkyspawner.menu.lore.set`**
+* **`silkyspawner.menu.lore.insert`**
+* **`silkyspawner.menu.lore.remove`**
+### _**4. Mob Changing**_
+* **`silkyspawner.changemob.*`** - Can change to any kind of mob
+* **`silkyspawner.changemob.[mob name]`**
 
 # _**```Quick Tips```**_
 ## Troubles with configurations? 

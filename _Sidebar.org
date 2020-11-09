@@ -1,0 +1,60 @@
+[[https://i.ibb.co/h18DG6v/Silky-Sapwner-Icon.png]]
+
+* [[https://github.com/knighthat/SilkySpawner/wiki/Download-Install][Download/Install]]
+* [[https://github.com/knighthat/Silky-Spawner/wiki#examples][Examples]]
+#+BEGIN_QUOTE
+[[https://pastebin.com/QZ58RgTe][config.yml]]
+
+[[https://pastebin.com/bwNjpTfr][message.yml]]
+
+[[https://pastebin.com/SJX46Jvj][guisconfig.yml]]
+
+[[https://pastebin.com/4p2g7PFT][mobs.yml]]
+#+END_QUOTE
+* [[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature][Features List]]
+#+BEGIN_QUOTE
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#main-ability][Main feature]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#setchange-spawners-name][Set name]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#modifying-lore][Lore modification]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#floating-name-and-lore][Floating name & lore]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#custom-enchantment][Custom Enchantment]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#creating-spawners][Creating spawners]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#changing-mob-type][Change spawned type]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#mobs-name][Mobs' name]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter][Commands getter]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus][Menus]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#symbols][Symbols]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#rgb-colors][RGB colors]]
+#+END_QUOTE
+
+* [[https://github.com/knighthat/SilkySpawner/wiki/Help-Command][Commands]]
+#+BEGIN_QUOTE
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help][help]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#reload][reload]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#enchant][enchant]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#setname][setname]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#lore][lore]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#remove][remove]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#create][create]]
+
+[[https://github.com/knighthat/SilkySpawner/wiki/Help-Command#gui][gui]]
+#+END_QUOTE
+
+* [[https://github.com/knighthat/SilkySpawner/wiki/Report-the-ErrorCode][ErrorCode]]

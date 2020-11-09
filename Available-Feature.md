@@ -63,8 +63,8 @@ Special thing about this is you can change it in config.yml
 Hints: Every buttons' name can be changed in guisconfig.yml file, don't worry if you did something wrong, because everything will be restored after you move those files outside the plugin's folder and restart the server.  
 
 # Symbols
-> In order to make this plugin more interesting, a file named symbols.txt is added to plugin's folder. Basically, plugin will automatically replace string given inside the file to the symbol(s) next to it. For example, if you want to turn "**heart**" into "**♥**", please follow this formula "**[<string>]<symbol(2)>**" with brackets "[]" are mandatory, "<string>" is what you want to be replaced, and <symbols> is what the string will be turned into.\
-```Special: The counting system only counts the symbols not the string```
+> In order to make this plugin more interesting, a file named symbols.txt is added to plugin's folder. Basically, plugin will automatically replace string given inside the file to the symbol(s) next to it. For example, if you want to turn "**heart**" into "**♥**", please follow this formula "**[<character(s)>]<symbol(s)>**" with brackets "[]" are mandatory, "<character(s)>" is what you want to be replaced, and <symbols> is what the string will be turned into.\
+```Special: The counting system only counts the symbols not the characters```
 
 # RGB colors
 > Yes, RGB is now included, but you must be using HEX code in order to translate it. For example, **#000000**white will return white with black color.\

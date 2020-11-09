@@ -70,5 +70,5 @@ Hints: Every buttons' name can be changed in guisconfig.yml file, don't worry if
 # RGB colors
 > Yes, RGB is now included, but you must be using HEX code in order to translate it. For example, **#000000**white will return white with black color.\
 ```Special: HEX code will be counted as 2 characters in the counting system as long as CountTheCodes is on.```\
-_**Warning: Due to the limitation (of something that I don't know), the floating name and lore can be display at certain length, which means if you abuse the codes, some characters will be gone after placing spawner down although it still being display on item.**_
+_**Warning: Due to the limitation (of something that I don't know), the floating name and lore can be display at certain length, which means if you abuse the codes, some characters will be gone after placing spawner down although it still being display on item.**_\
 ![illustration](https://i.ibb.co/mqXqvck/image-2020-11-09-093434.png)

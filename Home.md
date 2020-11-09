@@ -1,12 +1,11 @@
-![](https://i.ibb.co/Tvp20L4/Banner.png)
-
-
 # _**```Description```**_
 Main ability is to pick up a spawner with enchantment (**CustomEnchantment** or **SilkTouch**).
 But there are few more features that you may need below. Check it out!
-> To see download/install instruction, please visit ☞ [_**THIS**_](https://github.com/knighthat/Silky-Spawner/wiki/Download-Install) ☜ page.
 
-# **_```Examples```_**
+# _**```How to download/install```**_
+> Please visit [**_THIS_**](https://github.com/knighthat/Silky-Spawner/wiki/Download-Install) site for more infomation
+
+# _**```Examples```**_
 + [config.yml](https://pastebin.com/QZ58RgTe)
 + [message.yml](https://pastebin.com/bwNjpTfr)
 + [guisconfig.yml](https://pastebin.com/bwNjpTfr)

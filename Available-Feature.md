@@ -49,7 +49,7 @@
 > You don't like making spawner with the same name and lore except the spawn type? Very easy for you because I have just a thing for ya. Mob inside the spawner block can be changed by using right-click a spawn egg to spawner. And boom, you just got a new spawn type with the same name and lore.
 
 # Mob's Name
-> For more feature, I'll let you change the mob name to another name that you'd like to.\
+> Further more, I'll let you change the mob name to another name that you'd like to.\
 > Everything can be modified inside the mobs.yml file.\
 > All the mobs listed there is the current mobs, also the available mobs that work with my plugin. In the future, more mobs will be added.
 

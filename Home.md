@@ -7,10 +7,10 @@ But there are few more features that you may need below. Check it out!
 > To see download/install instruction, please visit ☞ [_**THIS**_](https://github.com/knighthat/Silky-Spawner/wiki/Download-Install) ☜ page.
 
 # **_```Examples```_**
-* [config.yml](https://pastebin.com/QZ58RgTe)
-* [message.yml](https://pastebin.com/bwNjpTfr)
-* [guisconfig.yml](https://pastebin.com/bwNjpTfr)
-* [mobs.yml](https://pastebin.com/4p2g7PFT)
++ [config.yml](https://pastebin.com/QZ58RgTe)
++ [message.yml](https://pastebin.com/bwNjpTfr)
++ [guisconfig.yml](https://pastebin.com/bwNjpTfr)
++ [mobs.yml](https://pastebin.com/4p2g7PFT)
 
 
 # _**```Available Features```**_
@@ -25,7 +25,7 @@ But there are few more features that you may need below. Check it out!
 * [Annotation and command suggestion (most commands).](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
 * [Replacing string with symbols.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#symbols)
 * [RGB colors](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#rgb-colors)
-[***Special:** Menu for each command.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
+* ***Special:** [Menu for each command.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
 
 
 # _**```Commands```**_

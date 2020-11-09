@@ -23,6 +23,8 @@ But there are few more features that you may need below. Check it out!
 * [Changing spawn type by using spawn egg.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#changing-mob-type)
 * [Changing mob’s name (supported types only).](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#mobs-name)
 * [Annotation and command suggestion (most commands).](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
+* [Replacing string with symbols.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#symbols)
+* [RGB colors](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#rgb-colors)
 [***Special:** Menu for each command.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
 
 

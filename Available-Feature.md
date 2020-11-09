@@ -60,4 +60,4 @@ Special thing about this is you can change it in config.yml
 
 # Menus
 > This feature is a longgg explanation, so I'll let you discover it (Because I'm lazy and because it's really easy to understand.)\
-Hints: Every buttons' name can be changed in guisconfig.yml file, don't worry if you did something wrong, because everything will be restored after you move those files outside the plugin's folder and restart the server.
+Hints: Every buttons' name can be changed in guisconfig.yml file, don't worry if you did something wrong, because everything will be restored after you move those files outside the plugin's folder and restart the server.  

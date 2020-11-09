@@ -19,6 +19,8 @@
 * [Mob's name](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#mobs-name)
 * [Commands getter](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
 * [Menus](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
+* [Symbols](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#symbols)
+* [RGB](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#rgb-colors)
 
 ## [_**Commands**_](https://github.com/knighthat/SilkySpawner/wiki/Help-Command)
 * [help](https://github.com/knighthat/SilkySpawner/wiki/Help-Command#help)

@@ -44,6 +44,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 ### _**1. Admin**_
 * **`silkyspawner.*`** - Most powerful permission
 * **`silkyspawner.admin`** - Requires to reload the plugin
+* **`silkyspawner.length.bypass`** - Immune with the length limitation
 ### _**2. Commands**_
 * **`silkyspawner.command.*`** - Can cast any commands with this permission.
 * **`silkyspawner.command.setname`**

@@ -24,6 +24,7 @@ Please visit [**_THIS_**](https://github.com/knighthat/Silky-Spawner/wiki/Downlo
 * [Annotation and command suggestion (most commands).](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#command-getter)
 * [Replacing string with symbols.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#symbols)
 * [RGB colors](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#rgb-colors)
+* [Spawner's status](https://github.com/knighthat/Silky-Spawner/wiki/Available-Features#spawners-information)
 * ***Special:** [Menu for each command.](https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#menus)
 
 

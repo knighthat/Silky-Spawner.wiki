@@ -47,7 +47,8 @@ Despite all the things listed above, here are some advantages and disadvantages 
 > ![illustration](https://i.ibb.co/7gWPQDF/mainfeature.png)
 
 # Changing Mob Type
-> You don't like making spawner with the same name and lore except the spawn type? Very easy for you because I have just a thing for ya. Mob inside the spawner block can be changed by using right-click a spawn egg to spawner. And boom, you just got a new spawn type with the same name and lore.
+> You don't like making spawner with the same name and lore except the spawn type? Very easy for you because I have just a thing for ya. Mob inside the spawner block can be changed by using right-click a spawn egg to spawner. And boom, you just got a new spawn type with the same name and lore.\
+For more fun, a command **changemob** was added. To use this command, simply just hold you spawner in your hand and type in chat **`/silkyspawner changemob [Mob type]`** and hit Enter. Make sure that you have that spawned egg in your inventory or you'll never be able to change it.
 
 # Mob's Name
 > Further more, I'll let you change the mob name to another name that you'd like to.\
@@ -68,7 +69,10 @@ Hints: Every buttons' name can be changed in guisconfig.yml file, don't worry if
 ![](https://i.ibb.co/YWn1J3D/image-2020-11-09-093730.png)
 
 # RGB colors
-> Yes, RGB is now included, but you must be using HEX code in order to translate it. For example, **#000000**white will return white with black color.\
+> Yes, RGB is now included, but you must be using HEX code in order to translate it. For example, **#000000**white will return white string with black color.\
 ```Special: HEX code will be counted as 2 characters in the counting system as long as CountTheCodes is on.```\
 _**Warning: Due to the limitation (of something that I don't know), the floating name and lore can be display at certain length, which means if you abuse the codes, some characters will be gone after placing spawner down although it still being display on item.**_\
 ![illustration](https://i.ibb.co/mqXqvck/image-2020-11-09-093434.png)
+
+# Spawner's information
+> From v0.4.0, a command **status** was added to show some basic information of spawner. The command is **`/silkyspawner status [hand/look]`**

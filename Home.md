@@ -39,6 +39,7 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 6. **`/silkyspawner remove [radius]`**: Remove all the floating name and lore within the given radius.
 7. **`/silkyspawner create [mob name]`**: Give you a spawner contains creature that you indicated.
 8. **`/silkyspawner gui`**: Open main page of menus.
+9. **`/silkyspawner status [hand/look]`**: Shows status of the spawner.
 
 
 # _**```Permissions```**_
@@ -63,6 +64,10 @@ All sub commands below must be started with either: **/silkyspawner**, **/spawne
 * **`silkyspawner.command.lore.set`**
 * **`silkyspawner.command.lore.insert`**
 * **`silkyspawner.command.lore.remove`**
+-
+* **`silkyspawner.command.changemob.[Mob type]`**
+-
+* **`silkyspawner.command.status`**
 ### _**3. Menu**_
 * **`silkyspawner.menu.*`** - Access to anything in menu.
 - 

@@ -36,6 +36,8 @@
 [[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#symbols][Symbols]]
 
 [[https://github.com/knighthat/Silky-Spawner/wiki/Available-Feature#rgb-colors][RGB colors]]
+
+[[https://github.com/knighthat/Silky-Spawner/wiki/Available-Features#spawners-information][Spawner's status]]
 #+END_QUOTE
 
 * [[https://github.com/knighthat/SilkySpawner/wiki/Help-Command][Commands]]
